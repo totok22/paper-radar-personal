@@ -1,1 +1,11 @@
-{}
+{
+  "2408.04821": {
+    "checked_at": "2026-12-07T12:34:34.560869+00:00",
+    "doi": "10.1016/j.trc.2025.105487",
+    "pages": "105487",
+    "title": "VLM-MPC: Model predictive controller augmented vision language model for autonomous driving",
+    "venue": "Transportation Research Part C: Emerging Technologies",
+    "volume": "183",
+    "year": "2026"
+  }
+}
