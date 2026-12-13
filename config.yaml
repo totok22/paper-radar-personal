@@ -245,7 +245,7 @@ topics:
     name: 大模型驱动的行为基元库增量式扩展
     query: large language model autonomous driving behavior decision planning
     description: >-
-      Using large language models (LLMs) as reasoning/decision   makers for autonomous
+      Using large language models (LLMs) as reasoning/decision makers for autonomous
       driving motion planning; knowledge-driven driving with memory and reflection;
       building and incrementally expanding a library of driving behavior primitives
       / skills (lane change, overtaking, yielding, merging) with LLM reasoning, code
