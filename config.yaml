@@ -159,6 +159,7 @@ sources:
       - hal.science
       - semanticscholar.org
 
+  crossref: {}
 embedding:                   # 预筛：配了 API 用 API；否则 local_model；再否则 TF-IDF
   # base_url: https://api.siliconflow.cn/v1
   # model: BAAI/bge-m3
@@ -244,81 +245,81 @@ topics:
     name: 大模型驱动的行为基元库增量式扩展
     query: large language model autonomous driving behavior decision planning
     description: >-
-      Using large language models (LLMs) as reasoning/decision makers for autonomous
-      driving motion planning;
-      knowledge-driven driving with memory and reflection; building and incrementally
-      expanding a library of
-      driving behavior primitives / skills (lane change, overtaking, yielding, merging)
-      with LLM reasoning,
-      code generation or continual learning.
+      Using large language models (LLMs) as reasoning/decision   makers for autonomous
+      driving motion planning; knowledge-driven driving with memory and reflection;
+      building and incrementally expanding a library of driving behavior primitives
+      / skills (lane change, overtaking, yielding, merging) with LLM reasoning, code
+      generation or continual learning.
     positive:
-      - {id: "ARXIV:2311.01043", title: "LLM4Drive: A Survey of Large Language Models
-          for Autonomous Driving"}
-      - {id: "ARXIV:2309.16292", title: "DiLu: A Knowledge-Driven Approach to Autonomous
-          Driving with Large Language Models"}
-      - {id: "ARXIV:2307.07162", title: "Drive Like a Human: Rethinking Autonomous
-          Driving with Large Language Models"}
-      - {id: "ARXIV:2310.01415", title: "GPT-Driver: Learning to Drive with GPT"}
+      - id: ARXIV:2311.01043
+        title: 'LLM4Drive: A Survey of Large Language Models for Autonomous Driving'
+      - id: ARXIV:2309.16292
+        title: 'DiLu: A Knowledge-Driven Approach to Autonomous Driving with Large
+          Language Models'
+      - id: ARXIV:2307.07162
+        title: 'Drive Like a Human: Rethinking Autonomous Driving with Large Language
+          Models'
+      - id: ARXIV:2310.01415
+        title: 'GPT-Driver: Learning to Drive with GPT'
     negative:
-      - "medical question answering large language model benchmark"
+      - medical question answering large language model benchmark
   - id: plan_vlm_scene_behavior
     direction: 运动规划
     name: 视觉语言大模型-场景行为映射
     query: vision language model autonomous driving planning
     description: >-
       Vision-language models (VLMs / multimodal LLMs) that map driving scenes (camera
-      images, BEV, scene graphs)
-      to driving behaviors, meta-actions or trajectories; end-to-end driving with
-      VLMs, driving VQA,
-      chain-of-thought reasoning for planning, dual fast/slow systems combining VLM
-      and classical planners.
+      images, BEV, scene graphs) to driving behaviors, meta-actions or trajectories;
+      end-to-end driving with VLMs, driving VQA, chain-of-thought reasoning for planning,
+      dual fast/slow systems combining VLM and classical planners.
     positive:
-      - {id: "ARXIV:2310.14414", title: "Vision Language Models in Autonomous Driving:
-          A Survey and Outlook"}
-      - {id: "ARXIV:2311.12320", title: "A Survey on Multimodal Large Language Models
-          for Autonomous Driving"}
-      - {id: "ARXIV:2402.12289", title: "DriveVLM: The Convergence of Autonomous Driving
-          and Large Vision-Language Models"}
-      - {id: "ARXIV:2312.14150", title: "DriveLM: Driving with Graph Visual Question
-          Answering"}
-      - {id: "ARXIV:2410.23262", title: "EMMA: End-to-End Multimodal Model for Autonomous
-          Driving"}
-      - {id: "ARXIV:2212.10156", title: "Planning-oriented Autonomous Driving (UniAD)"}
+      - id: ARXIV:2310.14414
+        title: 'Vision Language Models in Autonomous Driving: A Survey and Outlook'
+      - id: ARXIV:2311.12320
+        title: A Survey on Multimodal Large Language Models for Autonomous 
+          Driving
+      - id: ARXIV:2402.12289
+        title: 'DriveVLM: The Convergence of Autonomous Driving and Large Vision-Language
+          Models'
+      - id: ARXIV:2312.14150
+        title: 'DriveLM: Driving with Graph Visual Question Answering'
+      - id: ARXIV:2410.23262
+        title: 'EMMA: End-to-End Multimodal Model for Autonomous Driving'
+      - id: ARXIV:2212.10156
+        title: Planning-oriented Autonomous Driving (UniAD)
   - id: plan_primitive_dmp
     direction: 运动规划
     name: 基元的扩展与选择 + DMP 算法
     query: dynamical movement primitives trajectory generation
     description: >-
       Motion primitives and dynamical movement primitives (DMP) for on-road vehicles:
-      learning,
-      generalization, expansion and selection of driving primitives from demonstrations;
-      primitive-based
-      trajectory generation and motion planning for autonomous vehicles; probabilistic
-      movement primitives;
-      skill libraries and primitive selection. Robot-arm DMPs count only when the
-      paper transfers them to driving.
+      learning, generalization, expansion and selection of driving primitives from
+      demonstrations; primitive-based trajectory generation and motion planning for
+      autonomous vehicles; probabilistic movement primitives; skill libraries and
+      primitive selection. Robot-arm DMPs count only when the paper transfers them
+      to driving.
     positive:
-      - {id: "DOI:10.1162/NECO_a_00393", title: "Dynamical Movement Primitives: Learning
-          Attractor Models for Motor Behaviors"}
-      - {id: "ARXIV:1604.07446", title: "A Survey of Motion Planning and Control Techniques
-          for Self-driving Urban Vehicles"}
-
-  # ---------- 运动控制 ----------
+      - id: DOI:10.1162/NECO_a_00393
+        title: 'Dynamical Movement Primitives: Learning Attractor Models for Motor
+          Behaviors'
+      - id: ARXIV:1604.07446
+        title: A Survey of Motion Planning and Control Techniques for 
+          Self-driving Urban Vehicles
   - id: ctrl_scene_similarity_param
     direction: 运动控制
     name: 场景相似度驱动的控制参量优化
     query: scenario adaptive controller parameter tuning autonomous vehicle
     description: >-
       Adaptive tuning and optimization of vehicle controller parameters (MPC weights,
-      PID / LQR gains) driven by
-      driving scenario similarity or scenario classification; Bayesian optimization,
-      learning-based or
-      meta-learning based controller parameter adaptation across driving conditions
-      and road scenarios.
+      PID / LQR gains) driven by driving scenario similarity or scenario classification;
+      Bayesian optimization, learning-based or meta-learning based controller parameter
+      adaptation across driving conditions and road scenarios.
     positive:
-      - {id: "ARXIV:2408.04821", title: "VLM-MPC"}
-      - {id: "ARXIV:2310.03026", title: "LanguageMPC: Large Language Models as Decision
-          Makers for Autonomous Driving"}
+      - id: ARXIV:2408.04821
+        title: VLM-MPC
+      - id: ARXIV:2310.03026
+        title: 'LanguageMPC: Large Language Models as Decision Makers for Autonomous
+          Driving'
     extra_queries:
       - vehicle controller gain Bayesian optimization scenario adaptive
   - id: ctrl_vlm_scene_param
@@ -327,16 +328,18 @@ topics:
     query: language model controller parameters MPC autonomous driving
     description: >-
       Using LLMs or VLMs to map driving scene understanding to low-level control or
-      planning parameters,
-      e.g. generating MPC cost weights, constraints or controller configurations from
-      language/vision;
-      foundation models interfacing with optimization-based controllers.
+      planning parameters, e.g. generating MPC cost weights, constraints or controller
+      configurations from language/vision; foundation models interfacing with optimization-based
+      controllers.
     positive:
-      - {id: "ARXIV:2408.04821", title: "VLM-MPC"}
-      - {id: "ARXIV:2310.03026", title: "LanguageMPC: Large Language Models as Decision
-          Makers for Autonomous Driving"}
-      - {id: "ARXIV:2402.12289", title: "DriveVLM: The Convergence of Autonomous Driving
-          and Large Vision-Language Models"}
+      - id: ARXIV:2408.04821
+        title: VLM-MPC
+      - id: ARXIV:2310.03026
+        title: 'LanguageMPC: Large Language Models as Decision Makers for Autonomous
+          Driving'
+      - id: ARXIV:2402.12289
+        title: 'DriveVLM: The Convergence of Autonomous Driving and Large Vision-Language
+          Models'
     extra_queries:
       - vision language model MPC weights autonomous vehicle
   - id: ctrl_traj_dynamics_learning
@@ -347,13 +350,13 @@ topics:
     description: >-
       Trajectory feature extraction and clustering of driving data; learning or identifying
       ego-vehicle chassis dynamics parameters (tire model, cornering stiffness, mass)
-      from data;
-      data-driven / residual / neural vehicle dynamics models, Gaussian-process or
-      physics-informed
-      models for ego-vehicle control (excluding surrounding-vehicle trajectory prediction).
+      from data; data-driven / residual / neural vehicle dynamics models, Gaussian-process
+      or physics-informed models for ego-vehicle control (excluding surrounding-vehicle
+      trajectory prediction).
     positive:
-      - {id: "DOI:10.1109/IVS.2015.7225830", title: "Kinematic and Dynamic Vehicle
-          Models for Autonomous Driving Control Design"}
+      - id: DOI:10.1109/IVS.2015.7225830
+        title: Kinematic and Dynamic Vehicle Models for Autonomous Driving 
+          Control Design
     extra_queries:
       - tire model cornering stiffness vehicle dynamics identification
   - id: ctrl_mpc
@@ -362,79 +365,71 @@ topics:
     query: model predictive control autonomous vehicle trajectory tracking
     description: >-
       Model predictive control (MPC, nonlinear MPC, learning-based MPC) for autonomous
-      vehicle path tracking and
-      motion control, real-time embedded deployment of vehicle controllers, real-vehicle
-      experiments, bicycle models.
+      vehicle path tracking and motion control, real-time embedded deployment of vehicle
+      controllers, real-vehicle experiments, bicycle models.
     positive:
-      - {id: "ARXIV:2408.04821", title: "VLM-MPC"}
-      - {id: "DOI:10.1109/IVS.2015.7225830", title: "Kinematic and Dynamic Vehicle
-          Models for Autonomous Driving Control Design"}
-      - {id: "ARXIV:1604.07446", title: "A Survey of Motion Planning and Control Techniques
-          for Self-driving Urban Vehicles"}
+      - id: ARXIV:2408.04821
+        title: VLM-MPC
+      - id: DOI:10.1109/IVS.2015.7225830
+        title: Kinematic and Dynamic Vehicle Models for Autonomous Driving 
+          Control Design
+      - id: ARXIV:1604.07446
+        title: A Survey of Motion Planning and Control Techniques for 
+          Self-driving Urban Vehicles
     extra_queries:
       - learning-based MPC path tracking lateral longitudinal real vehicle
-
-  # ---------- 场景生成 ----------
   - id: scen_adversarial
     direction: 场景生成
     name: 车辆约束下的对抗场景生成
     query: adversarial safety-critical scenario generation autonomous driving
     description: >-
       Adversarial and safety-critical driving scenario generation for testing autonomous
-      vehicles under vehicle
-      constraints; adversarial agents, corner cases, falsification, reinforcement-learning
-      based scenario search,
-      plausibility of generated accidents.
+      vehicles under vehicle constraints; adversarial agents, corner cases, falsification,
+      reinforcement-learning based scenario search, plausibility of generated accidents.
     positive:
-      - {id: "ARXIV:2202.02215", title: "A Survey on Safety-Critical Driving Scenario
-          Generation: A Methodological Perspective"}
-      - {id: "ARXIV:2101.06549", title: "AdvSim: Generating Safety-Critical Scenarios
-          for Self-Driving Vehicles"}
-      - {id: "ARXIV:2112.05077", title: "STRIVE: Generating Useful Accident-Prone
-          Driving Scenarios via a Learned Traffic Prior"}
-      - {id: "ARXIV:2204.13683", title: "KING: Generating Safety-Critical Driving
-          Scenarios for Robust Imitation via Kinematics Gradients"}
+      - id: ARXIV:2202.02215
+        title: 'A Survey on Safety-Critical Driving Scenario Generation: A Methodological
+          Perspective'
+      - id: ARXIV:2101.06549
+        title: 'AdvSim: Generating Safety-Critical Scenarios for Self-Driving Vehicles'
+      - id: ARXIV:2112.05077
+        title: 'STRIVE: Generating Useful Accident-Prone Driving Scenarios via a Learned
+          Traffic Prior'
+      - id: ARXIV:2204.13683
+        title: 'KING: Generating Safety-Critical Driving Scenarios for Robust Imitation
+          via Kinematics Gradients'
   - id: scen_diffusion
     direction: 场景生成
     name: 基于扩散模型的动态场景生成
     query: diffusion model traffic scenario generation
     description: >-
       Diffusion models and other generative models for dynamic traffic scenario generation
-      and traffic simulation:
-      multi-agent trajectory generation, scene initialization and rollout, controllable
-      / guided diffusion.
+      and traffic simulation: multi-agent trajectory generation, scene initialization
+      and rollout, controllable / guided diffusion.
     positive:
-      - {id: "ARXIV:2210.17366", title: "CTG: Guided Conditional Diffusion for Controllable
-          Traffic Simulation"}
-      - {id: "ARXIV:2305.18452", title: "Generating Driving Scenes with Diffusion"}
-      - {id: "ARXIV:2412.12129", title: "SceneDiffuser: Efficient and Controllable
-          Driving Simulation Initialization and Rollout"}
+      - id: ARXIV:2210.17366
+        title: 'CTG: Guided Conditional Diffusion for Controllable Traffic Simulation'
+      - id: ARXIV:2305.18452
+        title: Generating Driving Scenes with Diffusion
+      - id: ARXIV:2412.12129
+        title: 'SceneDiffuser: Efficient and Controllable Driving Simulation Initialization
+          and Rollout'
     negative:
-      - "text-to-image diffusion image editing portrait"
+      - text-to-image diffusion image editing portrait
   - id: scen_kinematic_constrained
     direction: 场景生成
     name: 车辆运动学约束的场景生成
     query: kinematically feasible trajectory generation traffic simulation
     description: >-
       Scenario and trajectory generation that enforces vehicle kinematic / dynamic
-      feasibility constraints,
-      physically plausible multi-agent traffic simulation, rule- or STL-guided generation,
-      differentiable kinematics.
+      feasibility constraints, physically plausible multi-agent traffic simulation,
+      rule- or STL-guided generation, differentiable kinematics.
     positive:
-      - {id: "ARXIV:2204.13683", title: "KING: Generating Safety-Critical Driving
-          Scenarios for Robust Imitation via Kinematics Gradients"}
-      - {id: "ARXIV:2210.17366", title: "CTG: Guided Conditional Diffusion for Controllable
-          Traffic Simulation"}
-  - id: scen_data_management
-    direction: 场景生成
-    name: 场景数据管理、标注与后处理
-    query: driving scenario database extraction annotation
-    description: >-
-      Driving scenario data management: scenario extraction and mining from naturalistic
-      driving data,
-      scenario description languages (OpenSCENARIO), annotation and labeling tools,
-      scenario databases,
-      post-processing software and toolchains for simulation-based testing.
-    positive:
-      - {id: "ARXIV:2202.02215", title: "A Survey on Safety-Critical Driving Scenario
-          Generation: A Methodological Perspective"}
+      - id: ARXIV:2204.13683
+        title: 'KING: Generating Safety-Critical Driving Scenarios for Robust Imitation
+          via Kinematics Gradients'
+      - id: ARXIV:2210.17366
+        title: 'CTG: Guided Conditional Diffusion for Controllable Traffic Simulation'
+exclusions:
+  files: []
+  dirs: []
