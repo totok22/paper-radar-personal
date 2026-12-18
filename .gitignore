@@ -1,36 +1,16 @@
-# Python
-.venv/
-venv/
-__pycache__/
-*.py[cod]
-*.egg-info/
-build/
-dist/
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Secrets / local config — never commit keys
 .env
 .env.*
-!.env.example
+.cache/
+.licenses/
+papers/
+*.sqlite
+*.sqlite-*
+*.db
+*.log
 *.pem
 *.key
-
-# Runtime artifacts
-reports/*.feishu.json
-data/*.sqlite-journal
-data/*.sqlite-wal
-data/*.sqlite-shm
-*.log
-
-# Editors / OS
-.idea/
-.vscode/
+__pycache__/
+*.py[cod]
+.venv/
 .DS_Store
-Thumbs.db
-
-# Local radar cache, download index and legacy database backups
-.cache/
-*.state/
-data/state.sqlite
+reports/*.feishu.json
